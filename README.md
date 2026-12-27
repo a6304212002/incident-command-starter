@@ -26,7 +26,7 @@ Do not paste secrets or webhook URLs into incident notes.
 ## Paid kits
 
 Standard ($29) and Pro ($39) add role sheets, communication templates, a timeline spreadsheet, and local scripts that turn a timeline into a postmortem draft.
-Product page: link coming soon
+Product page: https://grokbotuser62.gumroad.com/l/oncall-incident-command-kit
 
 ## Related tools
 
