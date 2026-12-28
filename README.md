@@ -5,6 +5,8 @@ Use it when an incident has already started and you need a one-page response car
 
 This repository contains **only** the free starter. Paid Standard and Pro files, commercial licenses, scripts, and ZIP archives are not included.
 
+**Need role sheets, communication templates, and a timeline spreadsheet?** Standard ($29) and Pro ($39) are on Gumroad: [On-Call & Incident Command Kit](https://grokbotuser62.gumroad.com/l/oncall-incident-command-kit).
+
 ## What this starter includes
 
 - `LICENSE` — MIT
@@ -23,6 +25,15 @@ This repository contains **only** the free starter. Paid Standard and Pro files,
 Use role names only: Incident Commander, Ops, Comms, Scribe.
 Do not paste secrets or webhook URLs into incident notes.
 
+## Free vs paid kits
+
+| Capability | Free MIT starter | Paid Standard / Pro |
+| --- | --- | --- |
+| First 10 minutes response card, short SEV1–SEV4 table, blank postmortem template, synthetic timeline | Yes | Not listed in this README |
+| Role sheets, communication templates, timeline spreadsheet | No | Yes |
+| Local scripts that turn a timeline into a postmortem draft | No | Yes |
+| License | MIT | Commercial (not included here) |
+
 ## Paid kits
 
 Standard ($29) and Pro ($39) add role sheets, communication templates, a timeline spreadsheet, and local scripts that turn a timeline into a postmortem draft.
@@ -35,6 +46,17 @@ Prevent incidents before release: Release Gate & Rollback Kit checks release ris
 - Release Gate & Rollback Kit: https://grokbotuser62.gumroad.com/l/release-gate-rollback-kit
 - Developer Safety Pair: https://grokbotuser62.gumroad.com/l/developer-safety-pair
 - AI Coding Guardrails Kit: https://grokbotuser62.gumroad.com/l/ai-coding-guardrails-kit
+
+Free starters in the ops and reliability set:
+
+- [Database Incident Runbook Kit (free starter)](https://github.com/a6304212002/db-incident-starter): free MIT starter with a first-10-minutes triage card and one small read-only quick-health SQL check each for PostgreSQL and MySQL.
+- [Git Disaster Recovery Kit (free starter)](https://github.com/a6304212002/git-recovery-starter): free MIT starter with a read-only snapshot script and a recovery command card for the first hour after losing work in Git.
+- [Release Gate & Rollback Kit (free starter)](https://github.com/a6304212002/release-gate-starter): free offline MIT starter for a local pre-release check and a short rollback plan template.
+- [AI Coding Guardrails Kit (free starter)](https://github.com/a6304212002/agent-guardrails-starter): free MIT starter with plain-text AI coding guardrail rules and a zero-dependency Python pre-commit checker.
+
+## Support
+
+Contact the seller through the Gumroad product page or your Gumroad receipt.
 
 ## License
 
